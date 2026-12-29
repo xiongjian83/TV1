@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-29 05:04:03,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
+2026-12-29 12:33:24,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 
 📺央视频道,#genre#
 CCTV-1,http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
